@@ -26,6 +26,7 @@ Use the [research deployment guide](docs/DEPLOYMENT.md) to create the Python env
 
 ```bash
 python -m compileall -q Codeing
+python Codeing/check_notebook_syntax.py
 ```
 
 Compilation checks syntax only. It does not validate model accuracy, checkpoint compatibility, GPU operation, or notebook execution. For pipeline changes, report the exact enabled stages, environment, inputs, random settings, metrics, and output paths. Do not submit the generated dataset or overwrite published results to demonstrate a documentation fix.

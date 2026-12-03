@@ -5,6 +5,7 @@ scipy>=1.10
 pillow>=10.0
 tqdm>=4.66
 gdown>=5.2
+ipython>=8.0
 
 # Training, validation, and proposed-module smoke test
 torch>=2.2
